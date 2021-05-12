@@ -1,5 +1,3 @@
-# Preparing Video Files
-
 This document reviews the basic usage of [Handbrake](https://handbrake.fr/), courtesy of [@ZapRowsdower910](https://github.com/ZapRowsdower910), to re-encode video files for the usage of VSMP. Re-encoding your video files for VSMP can have a few advantages:
 - remove unusued data
     - audio

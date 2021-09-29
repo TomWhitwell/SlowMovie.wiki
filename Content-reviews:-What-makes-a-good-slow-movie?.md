@@ -46,9 +46,11 @@ Again, I expected this to work really well, perhaps it's just the file I got, bu
 ### The Holy Mountain ?/5
 Haven't left this running in the kitchen yet, suspect it would be fantastic with breakfast. 
 
+### The Grand Budapest Hotel 4/5?
+I've seen this movie 100 times so watching it so slowly was fun because I remembered lines from every scene. It's also very symmetrical and pretty
 
+### [WEVAL - SOMEDAY Music video](https://vimeo.com/328690392) 5/5
+Frames change so fast that every update is a treat. Played on slow settings with every step 1 frame.
 
-
-
-
-
+### Spirited Away 5/5
+Beautiful movie with great art and absurd character design

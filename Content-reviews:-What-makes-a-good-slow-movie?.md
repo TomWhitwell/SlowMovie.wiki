@@ -54,3 +54,6 @@ Frames change so fast that every update is a treat. Played on slow settings with
 
 ### Spirited Away 5/5
 Beautiful movie with great art and absurd character design
+
+### Marvel Cinematic Universe (MCU) 4/5
+Playing the full MCU in order takes some commitment, and not all the movies are great for SlowMovie (looking at you Thor: Dark World). There are standout moments from individual films for MCU fans though. Seeing a frame of Tony Stark suiting up in the original Iron Man or a team shots from the Avengers are always a fun surprise as the movies play out. It's also a fun conversation piece if playing in an area where guests can see and comment since the characters are well known. 

@@ -1,8 +1,7 @@
-## What makes a good slow movie?
-It's hard to predict what will work well as a Slow Movie and what won't. I haven't watched all of these all the way though, so add your impressions and recommendations below...
+It's hard to predict what will work well as a Slow Movie and what won't. I haven't watched all of these all the way though, so add your impressions and recommendations below.
 
 ### 2001: A Space Odyssey 5/5
-Heavily featured in [Bryan's original article](https://medium.com/s/story/very-slow-movie-player-499f76c48b62) and works brilliantly - beautiful image after beautiful image.
+Heavily featured in [Bryan's original article](https://medium.com/s/story/very-slow-movie-player-499f76c48b62) and works brilliantly — beautiful image after beautiful image.
 
 ### Isle of Dogs 5/5
 Wonderful, every frame is beautiful and crisp and full of little details.
@@ -53,7 +52,7 @@ I've seen this movie 100 times so watching it so slowly was fun because I rememb
 Frames change so fast that every update is a treat. Played on slow settings with every step 1 frame.
 
 ### Spirited Away 5/5
-Beautiful movie with great art and absurd character design
+Beautiful movie with great art and absurd character design.
 
 ### Marvel Cinematic Universe (MCU) 4/5
 Playing the full MCU in order takes some commitment, and not all the movies are great for SlowMovie (looking at you Thor: Dark World). There are standout moments from individual films for MCU fans though. Seeing a frame of Tony Stark suiting up in the original Iron Man or a team shots from the Avengers are always a fun surprise as the movies play out. It's also a fun conversation piece if playing in an area where guests can see and comment since the characters are well known. 
